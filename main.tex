@@ -42,8 +42,17 @@
 
 % Where graphic files are located
 \graphicspath{{figures/}}
+% \renewcommand{\thefigure}{\arabic{chapter}.\arabic{figure}}
+
+\usepackage{chngcntr}
+\counterwithin{figure}{chapter}
+
 
 \begin{document}
+
+
+% By standard, put floats on top of page, otherwise on following
+\floatplacement{tp}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Basic information
@@ -159,13 +168,27 @@ If there are some especially good things, you can use your chapter introduction 
 
 \chapter{Results}
 Present the possible results.
+afafd
+\newpage
+
+\begin{figure}
+
+\caption[~]{te ad \footnote{asdfadsf}}
+
+\end{figure}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Discussion
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \chapter{Discussion}
-Discuss the possible results.
+Discuss the possible results.\footnote{asdaf}
+
+\begin{figure}
+ad
+\caption{test}
+
+\end{figure}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Discussion
@@ -186,7 +209,7 @@ Put your perspective in relation to future possible directions and consequences.
 \cleardoublepage
 \renewcommand{\sc}[1]{\textsc{#1}}
 \bibliographystyle{acm}
-\bibliography{bibliography}
+\bibliography{bibliography} 
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% RESEARCH PAPERS
